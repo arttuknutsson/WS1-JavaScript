@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+/* ===== Exercise 1: Dog Years ===== */
+function calculateDogYears(humanAge) {
+    return humanAge * 7;
+}
+
+console.log("Dog years for age 5:", calculateDogYears(5));
+console.log("Dog years for age 10:", calculateDogYears(10));
+console.log("Dog years for age 21:", calculateDogYears(21));
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Debugging Challenge</h1>
+
+    <script>
+        // This code is fixed, Below are explanations of the fixes.
+
+        let i = 5;
+        let j = 10;
+        let k = 25;
+
+        // 1 fix: The name "Joe" is a string and need to be inside quotes.
+        let l = "Joe";
+
+        const arr = [3, 5, 7];
+
+        if (i < j) {
+            console.log("i is less than j");
+        } else if (j > k) {
+            console.log("j is greater than k");
+        } else {
+            // 2 fix: One console.log was missing quotes and that causes an error.
+            console.log("j");
+        }
+
+        // 3 fix: Loop must use arr.length instead of a fixed number to avoid errors.
+        // 4 fix: I used a different loop variable name to make the code clear and avoid confusion.
+        for (let index = 0; index < arr.length; index++) {
+            console.log(arr[index]);
+        }
+
+        console.log("l =", l);
+    </script>
+</body>
+</html>
